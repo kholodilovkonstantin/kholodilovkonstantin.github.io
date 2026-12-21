@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kholodilovkonstantin.github.io/tvoy-start/sitemap.xml
+Sitemap: https://kholodilovkonstantin.github.io/tvoy-start-swim/sitemap.xml
